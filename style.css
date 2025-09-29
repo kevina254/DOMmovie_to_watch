@@ -1,0 +1,134 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* General Page Styling */
+/*body {
+  font-family: Arial, sans-serif;
+  background: #cfd4d8;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+*/
+body{
+    background-image: url(./images/theatre.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #444;
+    letter-spacing: 4px;
+}
+main#wrapper {
+  background: #fff;
+  padding: 20px 30px;
+  background-color: #eee;
+  max-width: 960px;
+  margin: 40px auto;
+  border-radius: 6px;
+  padding:20px;
+  border: 3px solid #444;
+
+}
+
+#page-banner{
+    background-color: #df5b3f;
+    padding: 10px 0;
+    text-align: center;
+    color: #fff;
+}
+
+
+header#page-banner h1 {
+  color: #333;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+/* Movie List */
+#movie-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+#movie-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fafafa;
+  margin: 8px 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  transition: transform 0.2s ease;
+}
+
+#movie-list li:hover {
+  transform: scale(1.02);
+  background: #f1f1f1;
+}
+
+#movie-list .name {
+  flex-grow: 1;
+  font-weight: 500;
+  color: #222;
+}
+
+/* Buttons (Edit + Delete) */
+#movie-list .edit,
+#movie-list .delete {
+  cursor: pointer;
+  padding: 5px 10px;
+  margin-left: 8px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+#movie-list .edit {
+  background: #389fdb;
+  color: white;
+}
+
+#movie-list .edit:hover {
+  background: #08294e;
+}
+
+#movie-list .delete {
+  background: #f44336;
+  color: white;
+}
+
+#movie-list .delete:hover {
+  background: #4e0808;
+}
+
+/* Add Movie Form */
+#add-movie {
+  display: flex;
+  margin-top: 20px;
+}
+
+#add-movie input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px 0 0 8px;
+  outline: none;
+}
+
+#add-movie button {
+  padding: 10px 15px;
+  border: none;
+  background: #068a0d;
+  color: white;
+  border-radius: 0 8px 8px 0;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#add-movie button:hover {
+  background: #0e4d1d;
+}
